@@ -1,2 +1,2 @@
 Welcome to the wikipage wiki!
-Hi All
+Hi everyone
