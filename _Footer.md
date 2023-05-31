@@ -1,1 +1,1 @@
-About wiki
+This is a footer
