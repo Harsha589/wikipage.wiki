@@ -7,7 +7,7 @@ Hi everyone
 
 
 
-## <a id="anchortext" />overview![image](https://mma.prnewswire.com/media/1230167/Mphasis_Logo.jpg?p=publish)
+##<a id="anchortext"/>overview
 
 This is overview page
 
